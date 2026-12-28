@@ -1,2 +1,2 @@
 # Unity-3.5-code-to-HTML-converter
-A complex converter; the only things I currently have to prove its existence are a very glitchy recording and binary codes for coordinates.
+A complex converter; the only things I currently have to prove its existence are a very glitchy recording and binary codes for coordinates Edit: I need help improving HTML compatibility and adding physics. Currently, the program I’ve managed to put together only records a selected map along with a chosen character and their animations. If anyone is willing to help, please get in touch with me on Discord: xmyguel_x
